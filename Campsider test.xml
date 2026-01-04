@@ -1,0 +1,331 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>H en B Exclusive</Author>
+  <LastAuthor>Hamoodah Khadro</LastAuthor>
+  <Created>2025-12-23T13:59:40Z</Created>
+  <LastSaved>2025-12-24T14:48:42Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>20980</WindowHeight>
+  <WindowWidth>32767</WindowWidth>
+  <WindowTopX>140</WindowTopX>
+  <WindowTopY>620</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="12"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16" ss:Name="Heading 1">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="3"
+     ss:Color="#156082"/>
+   </Borders>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="15"
+    ss:Color="#0E2841" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s17">
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s18" ss:Parent="s16">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#262626" ss:Bold="1"/>
+   <Interior ss:Color="#A6C9EC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s19" ss:Parent="s16">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#262626" ss:Bold="1"/>
+   <Interior ss:Color="#A6C9EC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s20">
+   <Font ss:FontName="Aptos Display" x:CharSet="1" ss:Size="18" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s21">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s22">
+   <Font ss:FontName="Abadi Bold" x:CharSet="1" ss:Size="18" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s23">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s24">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="18"
+    ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s25">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="15" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s26">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="16" ss:Color="#000000"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="29" ss:ExpandedRowCount="16" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s17" ss:DefaultColumnWidth="97"
+   ss:DefaultRowHeight="24">
+   <Column ss:Index="4" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="368"/>
+   <Column ss:Index="8" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="114"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="170"/>
+   <Column ss:Index="12" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="112"/>
+   <Column ss:Index="14" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="119"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="157"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="165" ss:Span="1"/>
+   <Column ss:Index="18" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="159"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="129"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="170"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="175"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="142"/>
+   <Column ss:Index="24" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="128"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="132"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="120"/>
+   <Column ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="278"/>
+   <Column ss:Index="29" ss:StyleID="s17" ss:AutoFitWidth="0" ss:Width="144"/>
+   <Row ss:AutoFitHeight="0" ss:Height="40" ss:StyleID="s18">
+    <Cell><Data ss:Type="String">Catégorie</Data></Cell>
+    <Cell><Data ss:Type="String">Marque</Data></Cell>
+    <Cell><Data ss:Type="String">Modèle</Data></Cell>
+    <Cell><Data ss:Type="String">Photos</Data></Cell>
+    <Cell><Data ss:Type="String">Taille</Data></Cell>
+    <Cell ss:StyleID="s19"><Data ss:Type="String">&#10;État</Data></Cell>
+    <Cell><Data ss:Type="String">Genre</Data></Cell>
+    <Cell><Data ss:Type="String">Pratique vélo</Data></Cell>
+    <Cell ss:StyleID="s19"><Data ss:Type="String">&#10;Puissance batterie</Data></Cell>
+    <Cell><Data ss:Type="String">Moteur</Data></Cell>
+    <Cell><Data ss:Type="String">Année</Data></Cell>
+    <Cell ss:StyleID="s19"><Data ss:Type="String">&#10;Type VTT</Data></Cell>
+    <Cell ss:StyleID="s19"><Data ss:Type="String">&#10;Groupe</Data></Cell>
+    <Cell><Data ss:Type="String">Nombre de vitesse</Data></Cell>
+    <Cell><Data ss:Type="String">Type de cadre</Data></Cell>
+    <Cell><Data ss:Type="String">Batterie</Data></Cell>
+    <Cell><Data ss:Type="String">Couple Moteur</Data></Cell>
+    <Cell><Data ss:Type="String">Autonomie</Data></Cell>
+    <Cell><Data ss:Type="String">Fourche</Data></Cell>
+    <Cell><Data ss:Type="String">Amortisseur</Data></Cell>
+    <Cell><Data ss:Type="String">Type de freinage</Data></Cell>
+    <Cell><Data ss:Type="String">Porte bagage</Data></Cell>
+    <Cell><Data ss:Type="String">Freinage</Data></Cell>
+    <Cell><Data ss:Type="String">Roues</Data></Cell>
+    <Cell><Data ss:Type="String">Taille roues</Data></Cell>
+    <Cell ss:StyleID="s19"><Data ss:Type="String">&#10;Matière roues</Data></Cell>
+    <Cell><Data ss:Type="String">Autres informations</Data></Cell>
+    <Cell><Data ss:Type="String">Stock</Data></Cell>
+    <Cell><Data ss:Type="String">EAN</Data></Cell>
+   </Row>
+   <Row ss:Height="410">
+    <Cell><Data ss:Type="String">VTC électriques</Data></Cell>
+    <Cell><Data ss:Type="String">Conway</Data></Cell>
+    <Cell><Data ss:Type="String">E-Exec</Data></Cell>
+    <Cell><Data ss:Type="String">https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_Refurbished_Gebruikte_fiets_688.jpg?v=1758447341|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447638|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_625Wh_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447614|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_Sram_SX_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447587|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_SX_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447566|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_Sram_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447557|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Conway_Xyron_S_2.7_E-Mountainbike_Aluminium_Sram_2022_Refurbished_Gebruikte_fiets_688.jpg?v=1758447550</Data></Cell>
+    <Cell><Data ss:Type="String">L</Data></Cell>
+    <Cell><Data ss:Type="String">Excellent</Data></Cell>
+    <Cell><Data ss:Type="String">Mixte</Data></Cell>
+    <Cell><Data ss:Type="String">All Mountain</Data></Cell>
+    <Cell><Data ss:Type="String">625Wh</Data></Cell>
+    <Cell><Data ss:Type="String">Bosch Drive Unit performance CX Gen 4</Data></Cell>
+    <Cell><Data ss:Type="Number">2022</Data></Cell>
+    <Cell><Data ss:Type="String">Tout-suspendu</Data></Cell>
+    <Cell><Data ss:Type="String">Sram SX</Data></Cell>
+    <Cell><Data ss:Type="Number">12</Data></Cell>
+    <Cell><Data ss:Type="String">Aluminium</Data></Cell>
+    <Cell><Data ss:Type="String">Bosch PowerTube </Data></Cell>
+    <Cell><Data ss:Type="String">85Nm</Data></Cell>
+    <Cell><Data ss:Type="String">720 Km</Data></Cell>
+    <Cell><Data ss:Type="String">RockShox 35 Silver savoirs traditionnels</Data></Cell>
+    <Cell><Data ss:Type="String">Fox Float DPS</Data></Cell>
+    <Cell><Data ss:Type="String">Disques</Data></Cell>
+    <Cell><Data ss:Type="String">Non</Data></Cell>
+    <Cell><Data ss:Type="String">Tektro Gemini Freinage hydraulique</Data></Cell>
+    <Cell><Data ss:Type="String">Schwalbe Nobby Nic</Data></Cell>
+    <Cell><Data ss:Type="String"> 27.5 pouces Roues</Data></Cell>
+    <Cell><Data ss:Type="String">Aluminium</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Type fiets: E-Bike | Elektrische Mountainbike | Allroad E-Bike&#10;Frame materiaal: Aluminium &#10;Framegrootte: L&#10;Cockpit:&#10;&#10;Stuur: Conway&#10;Remmen: Tektro Gemini Hydraulisch remmen&#10;Shifters: Sram SX &#10;Veringen:&#10;&#10;Voorvork: RockShox 35 Silver TK&#10;Achtervering: Fox Float DPS&#10;Wielen:&#10;&#10;Wielmaat: 27.5 inch wielen&#10;Banden: Schwalbe Nobby Nic&#10;Aandrijving:&#10;&#10;Componentengroep: Sram SX, 12-Speed&#10;Crankstel: Conway&#10;Overige onderdelen:&#10;&#10;Zadel: Selle Royal&#10;Zadelpen: Conway Dropperpost vanuit het stuur te bedienen  &#10;Elektrische Onderdelen:&#10;&#10;Motor: Bosch Drive Unit performance CX Gen 4, 85 Nm, 250 Watt&#10;Aantal ondersteuningsstanden: 4&#10;Motor Positie: Middenmotor&#10;Accu: Bosch PowerTube 625Wh&#10;Accu uitneembaar: Ja&#10;Display: Kiox &#10;Oplader: Inbegrepen&#10;Accessoires: &#10;&#10;Standaard: Inbegrepen </Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s26"><Data ss:Type="Number">6150720061059</Data></Cell>
+   </Row>
+   <Row ss:Height="410">
+    <Cell><Data ss:Type="String">Vélos de ville</Data></Cell>
+    <Cell><Data ss:Type="String">Kalkhoff</Data></Cell>
+    <Cell><Data ss:Type="String">Agattu 3.B Excite</Data></Cell>
+    <Cell><Data ss:Type="String">https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Refurbished_Gebruikte_fiets.jpg?v=1752137643|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_2021_Refurbished_Gebruikte_fiets.jpg?v=1752137661|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Shimano_Refurbished_Gebruikte_fiets.jpg?v=1752137705|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Shimano_2021_Refurbished_Gebruikte_fiets.jpg?v=1752137766|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_2021_Nexus_Refurbished_Gebruikte_fiets.jpg?v=1752137810|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Shimano_Nexus_Aluminium_Refurbished_Gebruikte_fiets.jpg?v=1752137828|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Aluminium_Shimano_Nexus_Refurbished_Gebruikte_fiets.jpg?v=1752137845|https://cdn.shopify.com/s/files/1/0664/9498/8556/files/Kalkhoff_Agattu_3.B_Excite_E-Bike_Aluminium_2021_Refurbished_Gebruikte_fiets.jpg?v=1752137861</Data></Cell>
+    <Cell><Data ss:Type="String">L</Data></Cell>
+    <Cell><Data ss:Type="String">Excellent</Data></Cell>
+    <Cell><Data ss:Type="String">Mixte</Data></Cell>
+    <Cell><Data ss:Type="String">Trail</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">500Wh</Data></Cell>
+    <Cell><Data ss:Type="String">Bosch Active Line Plus</Data></Cell>
+    <Cell><Data ss:Type="Number">2021</Data></Cell>
+    <Cell><Data ss:Type="String">Semi-rigide</Data></Cell>
+    <Cell><Data ss:Type="String">Shimano Nexus</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">Aluminium</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Bosch PowerTube</Data></Cell>
+    <Cell><Data ss:Type="String">50Nm</Data></Cell>
+    <Cell><Data ss:Type="String">11602 Km</Data></Cell>
+    <Cell ss:StyleID="s25"><Data ss:Type="String">Expédition SR Suntour NEX HLO</Data></Cell>
+    <Cell ss:Index="21"><Data ss:Type="String">Tambour</Data></Cell>
+    <Cell><Data ss:Type="String">Oui</Data></Cell>
+    <Cell><Data ss:Type="String">Magura HS11 Freins hydrauliques</Data></Cell>
+    <Cell><Data ss:Type="String">Schwalbe Energizer Active Plus</Data></Cell>
+    <Cell><Data ss:Type="String">28 pouces Roues</Data></Cell>
+    <Cell><Data ss:Type="String">Aluminium</Data></Cell>
+    <Cell ss:StyleID="s24"><Data ss:Type="String">Cadre:&#10;&#10;Taper: Vélo électrique | Vélo électrique Trekking Vélo | Allroad Vélo électrique&#10;Matière cadre: Aluminium &#10;Taille de trame: L | 55 cm&#10;Cockpit:&#10;&#10;Guidon: Réglable&#10;Freins: Magura HS11 Freins hydrauliques&#10;Sortichons: Shimano Nexus&#10;Suspendre:&#10;&#10;Fourche: Expédition SR Suntour NEX HLO&#10;Roues:&#10;&#10;Taille de la roue: 28 pouces Roues&#10;Pneus: Schwalbe Energizer Active Plus&#10;Conduire:&#10;&#10;Type d'accélération: Gigantesque &#10;Groupe de composants: Shimano Nexus, 8 Speed&#10;Taper: Ceinture | Belt&#10;Autres parties:&#10;&#10;Selle: Selle Royal Essenza+&#10;Tige de selle: Élastique Tige de selle  &#10;Pièces électriques:&#10;&#10;Moteur: Bosch Active Line Plus, 50 Nm, 250 Watt&#10;Nombre de positions de support: 4&#10;Position motrice: Moteur moyen&#10;Batterie: Bosch PowerTube 500Wh&#10;Batterie amovible: Oui&#10;Afficher: Bosch Intuvia&#10;Chargeur: Inclus&#10;Accessoires: &#10;&#10;Éclairage: Inclus &#10;Antivol: Inclus &#10;Garde-boue: Inclus &#10;Porte-bagages: Inclus &#10;Standard: Inclus </Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="Number">6150717379365</Data></Cell>
+   </Row>
+   <Row ss:Index="7">
+    <Cell ss:Index="4" ss:StyleID="s20"/>
+    <Cell ss:Index="14" ss:StyleID="s21"/>
+   </Row>
+   <Row ss:Index="10">
+    <Cell ss:Index="2" ss:StyleID="s22"/>
+   </Row>
+   <Row ss:Index="16">
+    <Cell ss:Index="13" ss:StyleID="s23"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Selected/>
+   <LeftColumnVisible>21</LeftColumnVisible>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>1</TopRowBottomPane>
+   <ActivePane>2</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>2</ActiveRow>
+     <ActiveCol>30</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C1</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Vélos VTT,VTT électriques,Vélos VTC,VTC électriques,Vélos de route,Vélos de route électriques,Vélos gravel &amp; voyage,Vélos gravel &amp; voyage électriques,Vélos de ville,Vélos de ville électriques&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C5</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;XXS,XS,S,M,M/L,L,XL,XXL&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C6</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Excellent&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C7</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Mixte&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C11</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;2017,2018,2019,2020,2021,2022,2023,2024,2025,2026&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C12</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Semi-rigide,Tout-suspendu&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C14</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;5,6,7,8,9,10,11,12,13&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C15</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Carbone,Aluminium&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C17</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;35Nm,40Nm,50Nm,55Nm,60Nm,65Nm,70Nm,75Nm,80Nm,85Nm,85/100Nm,90Nm,95Nm,100Nm,120Nm&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C21</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Disques,Tambour&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C8</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;All Mountain,Cross Country,Descente,Dirt,Enduro,Trail&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C22</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Oui,Non&quot;</Value>
+  </DataValidation>
+  <DataValidation xmlns="urn:schemas-microsoft-com:office:excel">
+   <Range>C26</Range>
+   <Type>List</Type>
+   <CellRangeList/>
+   <Value>&quot;Aluminium,Carbone&quot;</Value>
+  </DataValidation>
+ </Worksheet>
+</Workbook>
